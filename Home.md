@@ -32,10 +32,14 @@ or
 
 run and give input from the terminal prompt
 
-$ url_status.py < enter ><br>
-https://example.com<br>
-https://anothersite.com<br>
-https://some.example.com<br>
+$ url_status.py < enter >
+
+https://example.com
+
+https://anothersite.com
+
+https://some.example.com
+
 < crl + d > < enter >
 
 don't want download it?
@@ -46,8 +50,11 @@ or
 
 $ cat your_list_file.txt | python -c "$(curl -s https://raw.githubusercontent.com/jogind3r/scripts/master/url_status.py)"
 
-$ python -c "$(curl -s https://raw.githubusercontent.com/jogind3r/scripts/master/url_status.py)" < enter ><br>
-https://example.com<br>
-https://anothersite.com<br>
-https://some.example.com<br>
+$ python -c "$(curl -s https://raw.githubusercontent.com/jogind3r/scripts/master/url_status.py)" < enter >
+https://example.com
+
+https://anothersite.com
+
+https://some.example.com
+
 < crl + d > < enter >
