@@ -16,23 +16,23 @@ Purpose: testing, learning.
 
 how to:
 
-`cat` the URLs to script
+`cat` the URLs to [script](https://github.com/jogind3r/scripts/blob/master/url_status.py)
 
-$ cat your_url_list_file.txt | url_status.py
+$ cat your_url_list_file.txt | [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py)
 
 or
 
-$ some_stuff | url_status.py
+$ some_stuff | [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py)
 
 redirect input to the script
 
-$ url_status.py < your_url_list_file.txt
+$ [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py) < your_url_list_file.txt
 
 or 
 
 run and give input from the terminal prompt
 
-$ url_status.py < enter >
+$ [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py) < enter >
 
 https://example.com
 
