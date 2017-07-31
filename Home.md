@@ -16,23 +16,31 @@ Purpose: testing, learning.
 
 how to:
 
-`cat` the URLs to [script](https://github.com/jogind3r/scripts/blob/master/url_status.py)
+cat the URLs to [script](https://github.com/jogind3r/scripts/blob/master/url_status.py)
 
+```
 $ cat your_url_list_file.txt | [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py)
+```
 
 or
 
+```
 $ some_stuff | [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py)
+```
 
 redirect input to the script
 
+```
 $ [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py) < your_url_list_file.txt
+```
 
 or 
 
 run and give input from the terminal prompt
 
+```
 $ [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py) < enter >
+```
 
 https://example.com
 
@@ -44,12 +52,18 @@ https://some.example.com
 
 don't want download it?
 use it like this:
+```
 $ python -c "$(curl -s https://raw.githubusercontent.com/jogind3r/scripts/master/url_status.py)" < your_list_file.txt
-
+```
 or 
 
+```
 $ cat your_list_file.txt | python -c "$(curl -s https://raw.githubusercontent.com/jogind3r/scripts/master/url_status.py)"
+```
 
+or just input from stdin
+
+```
 $ python -c "$(curl -s https://raw.githubusercontent.com/jogind3r/scripts/master/url_status.py)" < enter >
 https://example.com
 
@@ -58,3 +72,4 @@ https://anothersite.com
 https://some.example.com
 
 < crl + d > < enter >
+```
