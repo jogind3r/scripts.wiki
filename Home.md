@@ -40,7 +40,6 @@ run and give input from the terminal prompt
 
 ```
 $ [url_status.py](https://github.com/jogind3r/scripts/blob/master/url_status.py) < enter >
-```
 
 https://example.com
 
@@ -49,6 +48,7 @@ https://anothersite.com
 https://some.example.com
 
 < crl + d > < enter >
+```
 
 don't want download it?
 use it like this:
